@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.22F431
+test_cases:
+- expected_values:
+    CX90_DIST_DTC_CLR: 27763
+  response: 7E80562F4316C73
+- expected_values:
+    CX90_DIST_DTC_CLR: 27819
+  response: 7E80562F4316CAB

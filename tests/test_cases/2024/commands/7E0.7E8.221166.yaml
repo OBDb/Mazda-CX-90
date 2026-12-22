@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.221166
+test_cases:
+- expected_values:
+    CX90_EVAP_PURGE_CMD: 0
+  response: '7E8056211660000'
+- expected_values:
+    CX90_EVAP_PURGE_CMD: 61.68213
+  response: 7E8056211664EF4
+- expected_values:
+    CX90_EVAP_PURGE_CMD: 66.54968
+  response: 7E805621166552F

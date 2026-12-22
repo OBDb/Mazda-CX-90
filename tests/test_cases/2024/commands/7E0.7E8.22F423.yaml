@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.22F423
+test_cases:
+- expected_values:
+    CX90_FUEL_P: 67200
+  response: 7E80562F42302A0
+- expected_values:
+    CX90_FUEL_P: 77500
+  response: 7E80562F4230307
+- expected_values:
+    CX90_FUEL_P: 204700
+  response: 7E80562F42307FF
+- expected_values:
+    CX90_FUEL_P: 294500
+  response: 7E80562F4230B81

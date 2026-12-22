@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.22038E
+test_cases:
+- expected_values:
+    CX90_EVAP_V: 1.365
+  response: 7E80562038E0555
+- expected_values:
+    CX90_EVAP_V: 2.045
+  response: 7E80562038E07FD
+- expected_values:
+    CX90_EVAP_V: 2.305
+  response: 7E80562038E0901
+- expected_values:
+    CX90_EVAP_V: 2.57
+  response: 7E80562038E0A0A

@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.22093C
+test_cases:
+- expected_values:
+    CX90_ETC_ACT_DEG: 0.74805
+  response: 7E80562093C017F
+- expected_values:
+    CX90_ETC_ACT_DEG: 17.50195
+  response: 7E80562093C2301
+- expected_values:
+    CX90_ETC_ACT_DEG: 72.98828
+  response: 7E80562093C91FA

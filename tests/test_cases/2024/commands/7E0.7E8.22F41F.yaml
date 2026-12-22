@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.22F41F
+test_cases:
+- expected_values:
+    CX90_RUN_TIME: 128
+  response: 7E80562F41F0080
+- expected_values:
+    CX90_RUN_TIME: 258
+  response: 7E80562F41F0102
+- expected_values:
+    CX90_RUN_TIME: 1787
+  response: 7E80562F41F06FB
+- expected_values:
+    CX90_RUN_TIME: 1816
+  response: 7E80562F41F0718

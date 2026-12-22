@@ -1,0 +1,11 @@
+command_id: 7E1.7E9.221E1B
+test_cases:
+- expected_values:
+    CX90_SLAVE_T: 0
+  response: 7E905621E1B0000
+- expected_values:
+    CX90_SLAVE_T: 12284
+  response: 7E905621E1B2FFC
+- expected_values:
+    CX90_SLAVE_T: 13075
+  response: 7E905621E1B3313

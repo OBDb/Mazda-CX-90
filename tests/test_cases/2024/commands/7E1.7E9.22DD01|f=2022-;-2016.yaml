@@ -1,0 +1,8 @@
+command_id: 7E1.7E9.22DD01|f=2022-;-2016
+test_cases:
+- expected_values:
+    CX90_TRANS_ODO: 116233
+  response: 7E90662DD0101C609
+- expected_values:
+    CX90_TRANS_ODO: 116282
+  response: 7E90662DD0101C63A
