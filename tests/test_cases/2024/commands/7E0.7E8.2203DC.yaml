@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.2203DC
+test_cases:
+- expected_values:
+    CX90_HPFP_DES: 1015.26418
+  response: 7E8056203DC02BC
+- expected_values:
+    CX90_HPFP_DES: 1115.34022
+  response: 7E8056203DC0301
+- expected_values:
+    CX90_HPFP_DES: 3335.86801
+  response: 7E8056203DC08FC

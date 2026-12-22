@@ -1,0 +1,11 @@
+command_id: 775.77D.22D111
+test_cases:
+- expected_values:
+    CX90_TAILGATE_POWER_SUP: 12.2
+  response: 77D0462D1117A
+- expected_values:
+    CX90_TAILGATE_POWER_SUP: 14.1
+  response: 77D0462D1118D
+- expected_values:
+    CX90_TAILGATE_POWER_SUP: 14.2
+  response: 77D0462D1118E

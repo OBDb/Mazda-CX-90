@@ -1,0 +1,23 @@
+command_id: 7E0.7E8.221279
+test_cases:
+- expected_values:
+    CX90_IAT_SENS_V: 0.25904
+  response: '7E8056212790035'
+- expected_values:
+    CX90_IAT_SENS_V: 0.26393
+  response: '7E8056212790036'
+- expected_values:
+    CX90_IAT_SENS_V: 0.2737
+  response: '7E8056212790038'
+- expected_values:
+    CX90_IAT_SENS_V: 0.32258
+  response: '7E8056212790042'
+- expected_values:
+    CX90_IAT_SENS_V: 0.33724
+  response: '7E8056212790045'
+- expected_values:
+    CX90_IAT_SENS_V: 0.34213
+  response: '7E8056212790046'
+- expected_values:
+    CX90_IAT_SENS_V: 0.34702
+  response: '7E8056212790047'

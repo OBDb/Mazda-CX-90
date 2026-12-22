@@ -1,0 +1,11 @@
+command_id: 760.768.223302
+test_cases:
+- expected_values:
+    CX90_STEER_ANG_ACT: 310
+  response: 768056233020C1C
+- expected_values:
+    CX90_STEER_ANG_ACT: 843.5
+  response: 7680562330220F3
+- expected_values:
+    CX90_STEER_ANG_ACT: 887.9
+  response: 7680562330222AF

@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.220324
+test_cases:
+- expected_values:
+    CX90_HPFP_V: 1.15836
+  response: 7E80562032400ED
+- expected_values:
+    CX90_HPFP_V: 1.24633
+  response: 7E80562032400FF
+- expected_values:
+    CX90_HPFP_V: 1.25611
+  response: '7E8056203240101'
+- expected_values:
+    CX90_HPFP_V: 2.73705
+  response: '7E8056203240230'

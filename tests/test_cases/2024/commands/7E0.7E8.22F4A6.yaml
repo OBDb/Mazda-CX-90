@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.22F4A6
+test_cases:
+- expected_values:
+    CX90_PCM_VEH_ODO: 116233
+  response: 7E80762F4A60011BC5A
+- expected_values:
+    CX90_PCM_VEH_ODO: 116249.6
+  response: 7E80762F4A60011BD00
+- expected_values:
+    CX90_PCM_VEH_ODO: 116274.9
+  response: 7E80762F4A60011BDFD
+- expected_values:
+    CX90_PCM_VEH_ODO: 116275.8
+  response: 7E80762F4A60011BE06

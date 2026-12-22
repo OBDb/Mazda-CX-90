@@ -1,0 +1,8 @@
+command_id: 7E3.7EB.22F405
+test_cases:
+- expected_values:
+    CX90_7E3_ECT: 55
+  response: 7EB0462F4055F
+- expected_values:
+    CX90_7E3_ECT: 95
+  response: 7EB0462F40587

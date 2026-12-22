@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.220918
+test_cases:
+- expected_values:
+    CX90_TP2_V: 1.64
+  response: '7E8056209180668'
+- expected_values:
+    CX90_TP2_V: 3.833
+  response: 7E8056209180EF9
+- expected_values:
+    CX90_TP2_V: 3.841
+  response: 7E8056209180F01
+- expected_values:
+    CX90_TP2_V: 4.375
+  response: '7E8056209181117'

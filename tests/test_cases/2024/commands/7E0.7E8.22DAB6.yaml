@@ -1,0 +1,9 @@
+command_id: 7E0.7E8.22DAB6
+test_cases:
+- expected_values:
+    CX90_MIS_AVG_1: 9392
+    CX90_MIS_AVG_2: 62
+    CX90_MIS_AVG_3: 54313
+  response: |-
+    7E8100A62DAB624B000
+    7E8213ED4298C000000
