@@ -4,5 +4,11 @@ test_cases:
     CX90_BAT_V_7E0: 12.484
   response: 7E80562F44230C4
 - expected_values:
+    CX90_BAT_V_7E0: 13.82
+  response: 7E80562F44235FC
+- expected_values:
+    CX90_BAT_V_7E0: 13.825
+  response: 7E80562F4423601
+- expected_values:
     CX90_BAT_V_7E0: 14.204
   response: 7E80562F442377C

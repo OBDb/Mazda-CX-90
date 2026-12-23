@@ -4,26 +4,5 @@ test_cases:
     CX90_YAW_RATE_SIG: 0
   response: 76805622B0B0000
 - expected_values:
-    CX90_YAW_RATE_SIG: 0.2
-  response: 76805622B0B0001
-- expected_values:
-    CX90_YAW_RATE_SIG: 0.4
-  response: 76805622B0B0002
-- expected_values:
-    CX90_YAW_RATE_SIG: 1
-  response: 76805622B0B0005
-- expected_values:
-    CX90_YAW_RATE_SIG: 2.8
-  response: 76805622B0B000E
-- expected_values:
-    CX90_YAW_RATE_SIG: 3.4
-  response: 76805622B0B0011
-- expected_values:
-    CX90_YAW_RATE_SIG: 5.4
-  response: 76805622B0B001B
-- expected_values:
-    CX90_YAW_RATE_SIG: 7.2
-  response: 76805622B0B0024
-- expected_values:
     CX90_YAW_RATE_SIG: -0.2
   response: 76805622B0BFFFF

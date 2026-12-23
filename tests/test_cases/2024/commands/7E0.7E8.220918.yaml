@@ -4,11 +4,11 @@ test_cases:
     CX90_TP2_V: 1.64
   response: '7E8056209180668'
 - expected_values:
-    CX90_TP2_V: 3.833
-  response: 7E8056209180EF9
+    CX90_TP2_V: 3.584
+  response: 7E8056209180E00
 - expected_values:
-    CX90_TP2_V: 3.841
-  response: 7E8056209180F01
+    CX90_TP2_V: 3.835
+  response: 7E8056209180EFB
 - expected_values:
-    CX90_TP2_V: 4.375
-  response: '7E8056209181117'
+    CX90_TP2_V: 4.363
+  response: 7E805620918110B

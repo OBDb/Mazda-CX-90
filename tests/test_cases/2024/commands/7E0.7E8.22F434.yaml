@@ -1,8 +1,8 @@
 command_id: 7E0.7E8.22F434
 test_cases:
 - expected_values:
-    CX90_AIR_FUEL_RAT: 12.36751
-  response: 7E80762F4346C217EF8
+    CX90_AIR_FUEL_RAT: 12.10301
+  response: 7E80762F43469D17ECF
 - expected_values:
     CX90_AIR_FUEL_RAT: 14.52549
   response: 7E80762F4347EFF7FF8
@@ -10,8 +10,8 @@ test_cases:
     CX90_AIR_FUEL_RAT: 14.58268
   response: 7E80762F4347F7F8000
 - expected_values:
-    CX90_AIR_FUEL_RAT: 14.60547
-  response: 7E80762F4347FB27FFF
+    CX90_AIR_FUEL_RAT: 14.58938
+  response: 7E80762F4347F8E7FFF
 - expected_values:
     CX90_AIR_FUEL_RAT: 14.64032
   response: 7E80762F43480008004

@@ -1,11 +1,11 @@
 command_id: 7E0.7E8.22F43C
 test_cases:
 - expected_values:
-    CX90_CAT_TEMP: 383.2
-  response: 7E80562F43C1088
+    CX90_CAT_TEMP: 366
+  response: 7E80562F43C0FDC
 - expected_values:
-    CX90_CAT_TEMP: 652.5
-  response: 7E80562F43C1B0D
+    CX90_CAT_TEMP: 549.3
+  response: 7E80562F43C1705
 - expected_values:
     CX90_CAT_TEMP: 676.7
   response: 7E80562F43C1BFF

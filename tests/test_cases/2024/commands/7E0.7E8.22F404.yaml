@@ -4,5 +4,5 @@ test_cases:
     CX90_ENG_LOAD_PCT: 0
   response: 7E80462F40400
 - expected_values:
-    CX90_ENG_LOAD_PCT: 35.29412
-  response: 7E80462F4045A
+    CX90_ENG_LOAD_PCT: 40
+  response: 7E80462F40466

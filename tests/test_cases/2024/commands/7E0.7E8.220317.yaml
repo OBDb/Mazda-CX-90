@@ -7,5 +7,5 @@ test_cases:
     CX90_VCT_EXH_DUTY: 41.4032
   response: 7E80562031734FF
 - expected_values:
-    CX90_VCT_EXH_DUTY: 47.45483
-  response: 7E8056203173CBE
+    CX90_VCT_EXH_DUTY: 49.66736
+  response: 7E8056203173F93

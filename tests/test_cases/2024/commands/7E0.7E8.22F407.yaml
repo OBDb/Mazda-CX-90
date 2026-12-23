@@ -4,5 +4,5 @@ test_cases:
     CX90_LTFT: -7.03125
   response: 7E80462F40777
 - expected_values:
-    CX90_LTFT: 6.25
-  response: 7E80462F40788
+    CX90_LTFT: 8.59375
+  response: 7E80462F4078B
