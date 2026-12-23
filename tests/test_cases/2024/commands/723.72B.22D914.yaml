@@ -4,5 +4,5 @@ test_cases:
     CX90_HV_EV_BATT_SOC: 31.9
   response: 72B0562D914013F
 - expected_values:
-    CX90_HV_EV_BATT_SOC: 50.4
-  response: 72B0562D91401F8
+    CX90_HV_EV_BATT_SOC: 100
+  response: 72B0562D91403FE

@@ -4,8 +4,8 @@ test_cases:
     CX90_EVAP_PURGE_CMD: 0
   response: '7E8056211660000'
 - expected_values:
-    CX90_EVAP_PURGE_CMD: 61.68213
-  response: 7E8056211664EF4
+    CX90_EVAP_PURGE_CMD: 55.45349
+  response: 7E80562116646FB
 - expected_values:
     CX90_EVAP_PURGE_CMD: 66.54968
   response: 7E805621166552F

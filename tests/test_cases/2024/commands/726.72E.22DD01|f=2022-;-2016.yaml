@@ -4,5 +4,5 @@ test_cases:
     CX90_ODO_726: 116233
   response: 72E0662DD0101C609
 - expected_values:
-    CX90_ODO_726: 116282
-  response: 72E0662DD0101C63A
+    CX90_ODO_726: 116334
+  response: 72E0662DD0101C66E

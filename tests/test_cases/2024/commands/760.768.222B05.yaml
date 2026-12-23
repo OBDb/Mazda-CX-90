@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     CX90_DTSC_SWITCH: -1
   response: 76807622B0500000000
+- expected_values:
+    CX90_DTSC_SWITCH: -0.75
+  response: 76807622B0510000000

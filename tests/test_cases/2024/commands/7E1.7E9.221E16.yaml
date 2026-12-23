@@ -10,5 +10,8 @@ test_cases:
     CX90_ACT_GEAR_RAT: 1
   response: 7E905621E161000
 - expected_values:
+    CX90_ACT_GEAR_RAT: 1.30054
+  response: 7E905621E1614CF
+- expected_values:
     CX90_ACT_GEAR_RAT: 5.25879
   response: 7E905621E165424

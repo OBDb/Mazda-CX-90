@@ -4,6 +4,21 @@ test_cases:
     CX90_TAILGATE_POWER_SUP: 12.2
   response: 77D0462D1117A
 - expected_values:
+    CX90_TAILGATE_POWER_SUP: 13.6
+  response: 77D0462D11188
+- expected_values:
+    CX90_TAILGATE_POWER_SUP: 13.7
+  response: 77D0462D11189
+- expected_values:
+    CX90_TAILGATE_POWER_SUP: 13.8
+  response: 77D0462D1118A
+- expected_values:
+    CX90_TAILGATE_POWER_SUP: 13.9
+  response: 77D0462D1118B
+- expected_values:
+    CX90_TAILGATE_POWER_SUP: 14
+  response: 77D0462D1118C
+- expected_values:
     CX90_TAILGATE_POWER_SUP: 14.1
   response: 77D0462D1118D
 - expected_values:

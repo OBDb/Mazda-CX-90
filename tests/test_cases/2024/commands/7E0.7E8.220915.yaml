@@ -4,8 +4,8 @@ test_cases:
     CX90_APP2_V: 1.481
   response: 7E80562091505C9
 - expected_values:
-    CX90_APP2_V: 2.058
-  response: 7E805620915080A
+    CX90_APP2_V: 2.048
+  response: '7E8056209150800'
 - expected_values:
     CX90_APP2_V: 2.291
   response: 7E80562091508F3

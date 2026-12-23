@@ -7,8 +7,8 @@ test_cases:
     CX90_ETC_DSD_DEG: 3.49609
   response: 7E80562091A06FE
 - expected_values:
-    CX90_ETC_DSD_DEG: 18.50391
-  response: 7E80562091A2502
+    CX90_ETC_DSD_DEG: 13.50195
+  response: 7E80562091A1B01
 - expected_values:
     CX90_ETC_DSD_DEG: 77.67383
   response: 7E80562091A9B59

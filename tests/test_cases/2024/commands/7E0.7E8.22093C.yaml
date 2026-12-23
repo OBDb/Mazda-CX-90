@@ -7,5 +7,8 @@ test_cases:
     CX90_ETC_ACT_DEG: 17.50195
   response: 7E80562093C2301
 - expected_values:
+    CX90_ETC_ACT_DEG: 18.99805
+  response: 7E80562093C25FF
+- expected_values:
     CX90_ETC_ACT_DEG: 72.98828
   response: 7E80562093C91FA

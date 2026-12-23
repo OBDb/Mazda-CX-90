@@ -4,5 +4,5 @@ test_cases:
     CX90_ENG_LOAD_ACT: 0
   response: 7E80562F4430000
 - expected_values:
-    CX90_ENG_LOAD_ACT: 89.41176
-  response: 7E80562F44300E4
+    CX90_ENG_LOAD_ACT: 92.54902
+  response: 7E80562F44300EC

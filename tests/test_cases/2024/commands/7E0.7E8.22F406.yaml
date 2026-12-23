@@ -4,5 +4,5 @@ test_cases:
     CX90_STFT: -8.59375
   response: 7E80462F40675
 - expected_values:
-    CX90_STFT: 7.03125
-  response: 7E80462F40689
+    CX90_STFT: 10.15625
+  response: 7E80462F4068D

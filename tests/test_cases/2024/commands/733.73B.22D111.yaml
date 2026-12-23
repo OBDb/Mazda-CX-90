@@ -1,6 +1,15 @@
 command_id: 733.73B.22D111
 test_cases:
 - expected_values:
+    CX90_CTRL_MODULE_POWER: 14
+  response: 73B0462D1118C
+- expected_values:
+    CX90_CTRL_MODULE_POWER: 14.1
+  response: 73B0462D1118D
+- expected_values:
+    CX90_CTRL_MODULE_POWER: 14.3
+  response: 73B0462D1118F
+- expected_values:
     CX90_CTRL_MODULE_POWER: 14.4
   response: 73B0462D11190
 - expected_values:
