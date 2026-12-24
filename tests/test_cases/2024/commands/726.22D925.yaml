@@ -1,8 +1,8 @@
 command_id: 726.22D925
 test_cases:
 - expected_values:
-    CX90_TP_RR: 31.4
-  response: 72E0462D9259D
+    CX90_TP_RR: 31.2
+  response: 72E0462D9259C
 - expected_values:
     CX90_TP_RR: 40.6
   response: 72E0462D925CB

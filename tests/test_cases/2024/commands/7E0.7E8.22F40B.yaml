@@ -1,8 +1,8 @@
 command_id: 7E0.7E8.22F40B
 test_cases:
 - expected_values:
-    CX90_MAP_7E0: 3.19086
-  response: 7E80462F40B16
+    CX90_MAP_7E0: 3.04582
+  response: 7E80462F40B15
 - expected_values:
-    CX90_MAP_7E0: 16.09932
-  response: 7E80462F40B6F
+    CX90_MAP_7E0: 17.54971
+  response: 7E80462F40B79
